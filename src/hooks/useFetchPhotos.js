@@ -22,8 +22,7 @@ function useFetchPhotos() {
         };
 
         fetchPhotos();
-    }, []); // empty array = runs once on mount
-
+    }, []);
     return { photos, loading, error };
 }
 
