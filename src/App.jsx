@@ -1,5 +1,10 @@
+import Gallery from "./components/Gallery";
 function App() {
-  return <div>App component</div>;
+  return (
+    <div className="min-h-screen bg-gray-100">
+      <Gallery />
+    </div>
+  );
 }
 
 export default App;
